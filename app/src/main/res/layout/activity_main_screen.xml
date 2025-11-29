@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/mainscreenbg"
+    tools:context=".Main_Screen">
+
+    <TextView
+        android:id="@+id/tvSignUp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADD YOUR CONTACT"
+        android:layout_marginTop="90dp"
+        android:textSize="40dp"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:fontFamily="@font/font1"
+        android:textStyle="bold"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        app:boxStrokeColor="@color/black"
+        app:hintTextColor="@color/black"
+        android:background="@drawable/greybg"
+        app:startIconDrawable="@drawable/outline_person_24"
+        app:endIconMode="clear_text"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/greybg"
+            android:paddingStart="40dp"
+            android:paddingEnd="40dp"
+            android:id="@+id/nameEt"
+            android:textColorHint="@color/black"
+            android:inputType="text"
+            android:hint="Name" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        app:boxStrokeColor="@color/black"
+        app:hintTextColor="@color/black"
+        android:background="@drawable/greybg"
+        app:startIconDrawable="@drawable/outline_mail_24"
+        app:endIconMode="clear_text"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/greybg"
+            android:paddingStart="40dp"
+            android:paddingEnd="40dp"
+            android:id="@+id/emailEt"
+            android:textColorHint="@color/black"
+            android:inputType="text"
+            android:hint="Email" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        app:boxStrokeColor="@color/black"
+        app:hintTextColor="@color/black"
+        android:background="@drawable/greybg"
+        app:startIconDrawable="@drawable/baseline_call_24"
+        app:endIconMode="clear_text"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/greybg"
+            android:paddingStart="40dp"
+            android:paddingEnd="40dp"
+            android:id="@+id/phoneEt"
+            android:textColorHint="@color/black"
+            android:inputType="number"
+            android:hint="Phone number"
+            android:maxLength="10"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btnadd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="30dp"
+        android:text="Add Contact" />
+
+</LinearLayout>
